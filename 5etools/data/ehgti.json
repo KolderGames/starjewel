@@ -132,8 +132,7 @@
 						"source": "XPHB"
 					}
 				]
-			},
-			"uniqueId": "1dadc8d9-1f1a-4f98-b92c-012c57eff0b9"
+			}
 		},
 		{
 			"name": "Othersense",
@@ -162,12 +161,12 @@
 					"type": "timed",
 					"duration": {
 						"type": "hour",
-						"amount": 8
+						"amount": 2
 					}
 				}
 			],
 			"entries": [
-				"For the duration, a willing creature you touch has {@sense Othersense|EHGtI} with a range of 150 feet."
+				"For the duration, a willing creature you touch has {@sense Othersense|EHGtI} with a range of 60 feet."
 			],
 			"areaTags": [
 				"ST"
@@ -187,8 +186,7 @@
 						"source": "XPHB"
 					}
 				]
-			},
-			"uniqueId": "08f2294b-8c9b-4ff5-932e-4cbd85080832"
+			}
 		},
 		{
 			"name": "Ghostsight",
@@ -211,7 +209,7 @@
 					"type": "timed",
 					"duration": {
 						"type": "hour",
-						"amount": 8
+						"amount": 2
 					}
 				}
 			],
@@ -224,15 +222,14 @@
 				]
 			},
 			"entries": [
-				"For the duration, a willing creature you touch has {@sense Ghostsight|EHGtI} with a range of 150 feet."
+				"For the duration, a willing creature you touch has {@sense Ghostsight|EHGtI} with a range of 60 feet."
 			],
 			"source": "EHGtI",
 			"components": {
 				"v": true,
 				"s": true,
 				"m": "..."
-			},
-			"uniqueId": "20899469-f877-4908-8305-bc50efbab6a3"
+			}
 		},
 		{
 			"name": "Invigorate",
@@ -271,8 +268,7 @@
 				"v": true,
 				"s": true,
 				"m": "..."
-			},
-			"uniqueId": "5fac1889-4ce6-4d02-8a68-93ba033a288f"
+			}
 		},
 		{
 			"name": "Unveil",
@@ -318,8 +314,7 @@
 				"v": true,
 				"s": true,
 				"m": "..."
-			},
-			"uniqueId": "25d54a8f-3f82-496a-ab29-ef35979fc6d3"
+			}
 		},
 		{
 			"name": "Exorcism",
@@ -371,11 +366,10 @@
 						"When you cast this spell using a spell slot of 4th level or higher, you can target one additional creature for each slot level above 3rd."
 					]
 				}
-			],
-			"uniqueId": "4da68b97-89d0-47be-9f9b-b6d5c39bc3a4"
+			]
 		},
 		{
-			"name": "` Call Totem",
+			"name": "Call Totem",
 			"level": 1,
 			"school": "E",
 			"time": [
@@ -398,7 +392,7 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Wizard",
+						"name": "Druid",
 						"source": "XPHB"
 					}
 				]
@@ -410,8 +404,7 @@
 			"components": {
 				"v": true,
 				"s": true
-			},
-			"uniqueId": "b1034025-b465-4934-8d23-c1421c482f5f"
+			}
 		},
 		{
 			"name": "Cleanse",
@@ -502,7 +495,6 @@
 				}
 			],
 			"source": "EHGtI",
-			"uniqueId": "ecbf3099-0837-4e9b-9d47-675207bf03e5",
 			"components": {
 				"v": true,
 				"s": true,
@@ -609,8 +601,7 @@
 						"The damage increases by {@dice 2d8} for each spell slot level above 4."
 					]
 				}
-			],
-			"uniqueId": "9e5d8e93-7523-421c-845d-494e53a2842a"
+			]
 		},
 		{
 			"name": "Deluminate",
@@ -650,7 +641,6 @@
 				"v": true,
 				"s": true
 			},
-			"uniqueId": "09abe10e-3004-4bda-bb56-5be6b96ef3d3",
 			"entriesHigherLevel": [
 				{
 					"type": "entries",
@@ -727,8 +717,7 @@
 				"charmed",
 				"frightened",
 				"possessed|EHGtI"
-			],
-			"uniqueId": "25c1b940-b66e-469f-960b-c16857a24689"
+			]
 		},
 		{
 			"name": "Obviate",
@@ -780,8 +769,7 @@
 			],
 			"miscTags": [
 				"HL"
-			],
-			"uniqueId": "75ccf82d-f074-413f-822a-163f752016aa"
+			]
 		},
 		{
 			"name": "Detect Spirits",
@@ -842,8 +830,7 @@
 			"conditionInflict": [
 				"soulless",
 				"soulless|EHGtI"
-			],
-			"uniqueId": "a6e46ef5-846d-46e6-892b-a0bae1b91db9"
+			]
 		},
 		{
 			"name": "Read Aura",
@@ -894,8 +881,7 @@
 			},
 			"areaTags": [
 				"ST"
-			],
-			"uniqueId": "8904aec0-168e-4736-b718-3d7f41ae89c5"
+			]
 		},
 		{
 			"name": "Hexbeam",
@@ -1005,8 +991,7 @@
 						"The spell creates more than one beam when you reach higher levels: two beams at 5th level, three beams at 11th level, and four beams at 17th level. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam."
 					]
 				}
-			],
-			"uniqueId": "d05acafe-41a4-4f76-8494-700d77906254"
+			]
 		},
 		{
 			"name": "Overflow",
@@ -1045,7 +1030,7 @@
 				]
 			},
 			"entries": [
-				"For the duration, the primal force you are resonating with overflows from a point within range and fills a 15-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere}.",
+				"For the duration, the primal force you are resonating with, Overflows from a point within range and fills a 15-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere}.",
 				"If any of this spell's area overlaps with an area that Overflows with another primal force created by a spell of level 5 or lower, that other spell is dispelled."
 			],
 			"source": "EHGtI",
@@ -1053,8 +1038,7 @@
 				"v": true,
 				"s": true,
 				"m": "..."
-			},
-			"uniqueId": "7e6e5e24-f6f4-4a59-834d-faaf1b3eb373"
+			}
 		},
 		{
 			"name": "Spirit Ward",
@@ -1093,7 +1077,7 @@
 				}
 			],
 			"entries": [
-				"Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have {@variantrule Disadvantage|XPHB} on attack rolls against the target. The target also can't be possessed by or gain the {@condition Charmed|XPHB} or {@condition Frightened|XPHB} conditions from them. If the target is already possessed, {@condition Charmed|XPHB}, or {@condition Frightened|XPHB} by such a creature, the target has {@variantrule Advantage|XPHB} on any new saving throw against the relevant effect."
+				"Until the spell ends, one willing creature you touch is protected against Spirits. The protection grants several benefits. Spirits have {@variantrule Disadvantage|XPHB} on attack rolls against the target. The target also can't be possessed by or gain the {@condition Charmed|XPHB} or {@condition Frightened|XPHB} conditions from them. If the target is already possessed, {@condition Charmed|XPHB}, or {@condition Frightened|XPHB} by such a creature, the target has {@variantrule Advantage|XPHB} on any new saving throw against the relevant effect."
 			],
 			"affectsCreatureType": [
 				"aberration",
@@ -1132,11 +1116,10 @@
 						"source": "XPHB"
 					}
 				]
-			},
-			"uniqueId": "d982a3b8-2fbb-431c-95fd-66eb332bfe4c"
+			}
 		},
 		{
-			"name": "` Unphase",
+			"name": "Unphase",
 			"level": 2,
 			"school": "T",
 			"time": [
@@ -1170,8 +1153,7 @@
 			"source": "EHGtI",
 			"components": {
 				"v": true
-			},
-			"uniqueId": "da74c113-3698-40eb-829e-dc90cb8d0612"
+			}
 		},
 		{
 			"name": "Conjure Primal",
@@ -1290,8 +1272,7 @@
 						"source": "XPHB"
 					}
 				]
-			},
-			"uniqueId": "869ca36c-8d3f-4a68-b187-82c69bbe8817"
+			}
 		},
 		{
 			"name": "Ignore",
@@ -1333,8 +1314,7 @@
 			},
 			"conditionInflict": [
 				"invisibility"
-			],
-			"uniqueId": "1b10dd33-ab76-4078-8d35-8836e33771f5"
+			]
 		},
 		{
 			"name": "Soothe",
@@ -1373,8 +1353,7 @@
 				"v": true,
 				"s": true,
 				"m": "..."
-			},
-			"uniqueId": "f1964f88-ac39-4aa7-8b9f-e42797b663f3"
+			}
 		},
 		{
 			"name": "Nullmass",
@@ -1421,8 +1400,7 @@
 			"components": {
 				"v": true,
 				"s": true
-			},
-			"uniqueId": "1ccf10fb-a3ba-4bb6-a49f-e08d8b44774f"
+			}
 		},
 		{
 			"name": "Primal Sword",
@@ -1533,8 +1511,7 @@
 						"source": "XPHB"
 					}
 				]
-			},
-			"uniqueId": "5fba0002-e019-43ed-96db-787e525d499d"
+			}
 		},
 		{
 			"name": "Primal Fountain",
@@ -1574,11 +1551,10 @@
 				"v": true,
 				"s": true,
 				"m": "..."
-			},
-			"uniqueId": "3a6458e4-4bc6-4458-8dc7-0554be50ca77"
+			}
 		},
 		{
-			"name": "` Primal Wellspring",
+			"name": "Primal Wellspring",
 			"level": 4,
 			"school": "R",
 			"time": [
@@ -1620,8 +1596,7 @@
 			"components": {
 				"v": true,
 				"s": true
-			},
-			"uniqueId": "736d2272-c401-4a58-ad61-c1f4db091cd7"
+			}
 		},
 		{
 			"name": "Unravel",
@@ -1689,11 +1664,10 @@
 			},
 			"damageInflict": [
 				"void"
-			],
-			"uniqueId": "6cbe2c82-5616-4cd0-ac0e-fb74ac7b1c49"
+			]
 		},
 		{
-			"name": "` Splice",
+			"name": "Splice",
 			"level": 2,
 			"school": "C",
 			"time": [
@@ -1729,11 +1703,10 @@
 				"v": true,
 				"s": true,
 				"m": "..."
-			},
-			"uniqueId": "95590d01-4453-4c1d-819e-f2f78439e039"
+			}
 		},
 		{
-			"name": "` Trueshot",
+			"name": "Trueshot",
 			"level": 1,
 			"school": "T",
 			"time": [
@@ -1772,8 +1745,7 @@
 			"components": {
 				"v": true,
 				"s": true
-			},
-			"uniqueId": "7ef948d2-ce85-4705-b034-793d72d5f74e"
+			}
 		},
 		{
 			"name": "Force Bolt",
@@ -1782,7 +1754,7 @@
 			],
 			"source": "EHGtI",
 			"level": 0,
-			"school": "V",
+			"school": "R",
 			"time": [
 				{
 					"number": 1,
@@ -1896,8 +1868,7 @@
 						"source": "XPHB"
 					}
 				]
-			},
-			"uniqueId": "7db7cd83-71ca-4ae4-9daa-919d15c0859d"
+			}
 		},
 		{
 			"name": "Reveal",
@@ -1943,8 +1914,7 @@
 				"v": true,
 				"s": true,
 				"m": "..."
-			},
-			"uniqueId": "69b5cd6b-0fb7-4e7c-b425-a47893de2a1c"
+			}
 		},
 		{
 			"name": "Stabilizing Field",
@@ -2008,7 +1978,6 @@
 					}
 				]
 			},
-			"uniqueId": "c9a5f71e-ed60-4d28-b68a-54be91dc9c3e",
 			"conditionInflict": [
 				"phased|eh:set"
 			]
@@ -2055,7 +2024,6 @@
 				"s": true,
 				"m": "..."
 			},
-			"uniqueId": "1ecc8952-7205-47d0-bd0b-1dc7e722c6f7",
 			"entries": [
 				"A void extends from you in a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} for the duration. No one can cast spells, take {@action Magic|XPHB} actions, or create other magical effects inside the aura, and those things can't target or otherwise affect anything inside it. Magical properties of magic items don't work inside the aura or on anything inside it.",
 				"Areas of effect created by spells or other magic can't extend into the aura, and no one can teleport into or out of it or use planar travel there. Portals close temporarily while in the aura.",
@@ -2105,8 +2073,7 @@
 			"components": {
 				"v": true,
 				"s": true
-			},
-			"uniqueId": "96a67bd8-d572-4491-a01d-86c6c0c04b30"
+			}
 		},
 		{
 			"name": "Mind Void",
@@ -2155,8 +2122,7 @@
 						"The damage increases by {@dice 1d10} for each spell slot level above 1."
 					]
 				}
-			],
-			"uniqueId": "d4419beb-5bf8-4b0d-b592-485c0aca4515"
+			]
 		},
 		{
 			"name": "Wither",
@@ -2204,8 +2170,7 @@
 						"The spell creates two blobs at level 5, three blobs at level 11, and four blobs at level 17. Make a separate attack roll for each blob. The target gains one stack of {@hazard withering|EHSet} for each blob that hits."
 					]
 				}
-			],
-			"uniqueId": "e7cd8b2a-7763-4065-9b8d-c728e870b5ed"
+			]
 		},
 		{
 			"name": "Sever",
@@ -2264,7 +2229,6 @@
 				"s": true,
 				"m": "..."
 			},
-			"uniqueId": "55225046-a680-4ba9-9500-5a0e148ab7d8",
 			"conditionInflict": [
 				"coreless|ehgti",
 				"coreless|ehset"
@@ -2315,8 +2279,7 @@
 			"source": "EHGtI",
 			"components": {
 				"v": true
-			},
-			"uniqueId": "934ab007-1dd1-49a6-bba2-98e7baee0a62"
+			}
 		},
 		{
 			"name": "Primal Burst",
@@ -2403,7 +2366,6 @@
 				"v": true,
 				"s": true
 			},
-			"uniqueId": "d0b38711-01cf-4dbb-8f9f-934e15fbe8b6",
 			"entriesHigherLevel": [
 				{
 					"type": "entries",
@@ -2456,8 +2418,7 @@
 			"components": {
 				"v": true,
 				"s": true
-			},
-			"uniqueId": "6db71be3-327e-4ccd-85e6-337896ddd3d4"
+			}
 		},
 		{
 			"name": "Summon Primal",
@@ -2527,11 +2488,9 @@
 						"source": "XPHB"
 					}
 				]
-			},
-			"uniqueId": "318181af-3e18-4058-8da9-2d2b32b536d8"
+			}
 		},
 		{
-			"uniqueId": "72d8309e-8ab8-42ee-b10a-3904d243c439",
 			"name": "Voidbeam",
 			"level": 0,
 			"school": "G",
@@ -2657,265 +2616,13 @@
 					{
 						"name": "Paladin",
 						"source": "XPHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "EFA"
-					}
-				],
-				"fromSubclass": [
-					{
-						"class": {
-							"name": "Bard",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "College of Lore",
-							"shortName": "Lore",
-							"source": "XPHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Cleric",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Arcana Domain",
-							"shortName": "Arcana",
-							"source": "SCAG"
-						}
-					},
-					{
-						"class": {
-							"name": "Cleric",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Knowledge Domain",
-							"shortName": "Knowledge",
-							"source": "FRHoF"
-						}
-					},
-					{
-						"class": {
-							"name": "Fighter",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Eldritch Knight",
-							"shortName": "Eldritch Knight",
-							"source": "XPHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Paladin",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Oath of Devotion",
-							"shortName": "Devotion",
-							"source": "XPHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Rogue",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Arcane Trickster",
-							"shortName": "Arcane Trickster",
-							"source": "XPHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Sorcerer",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Divine Soul",
-							"shortName": "Divine Soul",
-							"source": "XGE"
-						}
-					},
-					{
-						"class": {
-							"name": "Sorcerer",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Lunar Sorcery",
-							"shortName": "Lunar",
-							"source": "DSotDQ"
-						}
-					},
-					{
-						"class": {
-							"name": "Sorcerer",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Clockwork Sorcery",
-							"shortName": "Clockwork",
-							"source": "XPHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Sorcerer",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Spellfire Sorcery",
-							"shortName": "Spellfire",
-							"source": "FRHoF"
-						}
-					},
-					{
-						"class": {
-							"name": "Wizard",
-							"source": "XPHB"
-						},
-						"subclass": {
-							"name": "Abjurer",
-							"shortName": "Abjurer",
-							"source": "XPHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Cleric",
-							"source": "PHB"
-						},
-						"subclass": {
-							"name": "Trickery Domain",
-							"shortName": "Trickery",
-							"source": "PHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Cleric",
-							"source": "PHB"
-						},
-						"subclass": {
-							"name": "Arcana Domain",
-							"shortName": "Arcana",
-							"source": "SCAG"
-						}
-					},
-					{
-						"class": {
-							"name": "Fighter",
-							"source": "PHB"
-						},
-						"subclass": {
-							"name": "Eldritch Knight",
-							"shortName": "Eldritch Knight",
-							"source": "PHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Paladin",
-							"source": "PHB"
-						},
-						"subclass": {
-							"name": "Oath of Devotion",
-							"shortName": "Devotion",
-							"source": "PHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Ranger",
-							"source": "PHB"
-						},
-						"subclass": {
-							"name": "Fey Wanderer",
-							"shortName": "Fey Wanderer",
-							"source": "TCE"
-						}
-					},
-					{
-						"class": {
-							"name": "Rogue",
-							"source": "PHB"
-						},
-						"subclass": {
-							"name": "Arcane Trickster",
-							"shortName": "Arcane Trickster",
-							"source": "PHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Sorcerer",
-							"source": "PHB"
-						},
-						"subclass": {
-							"name": "Divine Soul",
-							"shortName": "Divine Soul",
-							"source": "XGE"
-						}
-					},
-					{
-						"class": {
-							"name": "Sorcerer",
-							"source": "PHB"
-						},
-						"subclass": {
-							"name": "Clockwork Soul",
-							"shortName": "Clockwork Soul",
-							"source": "TCE"
-						}
-					},
-					{
-						"class": {
-							"name": "Sorcerer",
-							"source": "PHB"
-						},
-						"subclass": {
-							"name": "Lunar Sorcery",
-							"shortName": "Lunar",
-							"source": "DSotDQ"
-						}
 					}
 				]
-			},
-			"feats": [
-				{
-					"name": "Boon of Siberys",
-					"source": "EFA"
-				},
-				{
-					"name": "Drow High Magic",
-					"source": "XGE"
-				}
-			],
-			"rewards": [
-				{
-					"name": "Charm of the Talons",
-					"source": "BMT"
-				},
-				{
-					"name": "Golgari Charm",
-					"source": "GGR"
-				},
-				{
-					"name": "Izzet Charm",
-					"source": "GGR"
-				}
-			],
-			"uniqueId": "027b5db9-92fc-4e44-83d3-c3932201c3df"
+			}
 		},
 		{
-			"uniqueId": "544d9959-1748-491d-88b3-6c1737672aaf",
 			"name": "Disjoin",
-			"level": 3,
+			"level": 2,
 			"school": "G",
 			"time": [
 				{
@@ -2938,7 +2645,7 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Wizard",
+						"name": "Sorcerer",
 						"source": "XPHB"
 					}
 				]
@@ -2956,7 +2663,7 @@
 					"type": "entries",
 					"name": "Using a Higher-Level Spell Slot",
 					"entries": [
-						"The target loses a spell slot one level higher for each spell slot level above 3."
+						"The target loses a spell slot one level higher for each spell slot level above 2."
 					]
 				}
 			]
@@ -3022,11 +2729,9 @@
 						"source": "XPHB"
 					}
 				]
-			},
-			"uniqueId": "bd508aed-f1a0-4107-b872-dd157b6d059c"
+			}
 		},
 		{
-			"uniqueId": "d29f91ad-f838-4194-83a7-dc467d6951e2",
 			"name": "Greater Obfuscation",
 			"level": 4,
 			"school": "G",
@@ -3158,11 +2863,9 @@
 						"source": "EFA"
 					}
 				]
-			},
-			"uniqueId": "ba7cb899-e35f-451a-b567-cec253584d07"
+			}
 		},
 		{
-			"uniqueId": "4ecb57e9-928b-4c3a-9ac4-5afbaad3e977",
 			"name": "Recall",
 			"level": 3,
 			"school": "A",
@@ -3199,6 +2902,143 @@
 				"[Recall the soul of a creature if it has become lost in Tal Ailìn.]"
 			],
 			"source": "EHGtI"
+		},
+		{
+			"name": "Transfer",
+			"level": 2,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					}
+				]
+			},
+			"entries": [
+				"A creature of your choice within range gains a level 1 spell slot. The spell slot vanishes after it is expended or the target finishes a {@variantrule Long Rest|XPHB}. It can use this spell slot to cast any spell it has prepared."
+			],
+			"source": "EHGtI",
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "Using a Higher-Level Spell Slot",
+					"entries": [
+						"The spell slot gained is one level higher for each spell slot level above 2."
+					]
+				}
+			]
+		},
+		{
+			"name": "Primal Nova",
+			"level": 4,
+			"school": "R",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "emanation",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Cleric",
+						"source": "XPHB"
+					}
+				]
+			},
+			"entries": [
+				"An explosion of primal force surrounds you in a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation}, affecting all creatures based on your resonating primal force.",
+				{
+					"type": "entries",
+					"name": "Ahn",
+					"entries": [
+						""
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Dan",
+					"entries": [
+						""
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Fel",
+					"entries": [
+						""
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Lin",
+					"entries": [
+						"Each creature of your choice in the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} makes a Constitution saving throw, taking {@damage 5d6} Radiant damage on a failed save or half as much damage on a successful one. Each other creature in the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} regains {@dice 3d6} {@variantrule Hit Points|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Mas",
+					"entries": [
+						""
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nok",
+					"entries": [
+						""
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Pen",
+					"entries": [
+						""
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Tek",
+					"entries": [
+						""
+					]
+				}
+			],
+			"source": "EHGtI",
+			"components": {
+				"v": true
+			}
 		}
 	]
 }

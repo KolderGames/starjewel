@@ -24,7 +24,6 @@
 	},
 	"monster": [
 		{
-			"uniqueId": "ba0fa804-1ab5-48b5-b269-ac44036d68c2",
 			"name": "Silaria",
 			"size": [
 				"M"
@@ -52,7 +51,6 @@
 			"cr": "5"
 		},
 		{
-			"uniqueId": "6653ff5a-f8fe-4d56-a6fa-2e4a17f3e22b",
 			"name": "Silaria (Evolved)",
 			"size": [
 				"M"
@@ -81,7 +79,6 @@
 			"cr": "5"
 		},
 		{
-			"uniqueId": "129613ec-564f-438f-ba23-9f684552f356",
 			"name": "Sledge",
 			"size": [
 				"L"
@@ -131,7 +128,6 @@
 			}
 		},
 		{
-			"uniqueId": "bbb38c2e-0577-47b0-a8e2-7fa4f127e8f6",
 			"name": "Maldurian",
 			"size": [
 				"M"
@@ -159,13 +155,12 @@
 			"cr": "4"
 		},
 		{
-			"uniqueId": "04d5373b-d8b6-4f8d-b70f-55c07225d0ab",
 			"name": "Narana",
 			"size": [
 				"M"
 			],
 			"type": "monstrosity",
-			"source": "EHCC",
+			"source": "EHDA",
 			"alignment": null,
 			"ac": [
 				10
